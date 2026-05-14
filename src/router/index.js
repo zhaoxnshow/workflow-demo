@@ -15,6 +15,8 @@ const routes = [
     children: [
       { path: 'home', name: 'Home', component: () => import('../views/Home.vue'), meta: { title: 'Home' } },
       { path: 'workflow', name: 'Workflow', component: () => import('../views/Workflow.vue'), meta: { title: 'Workflow' } },
+      { path: 'workflow/create', name: 'WorkflowCreate', component: () => import('../views/WorkflowEditor.vue'), meta: { title: 'Create Workflow' } },
+      { path: 'workflow/edit/:id', name: 'WorkflowEdit', component: () => import('../views/WorkflowEditor.vue'), meta: { title: 'Edit Workflow' } },
       { path: 'tasks', name: 'Tasks', component: () => import('../views/Tasks.vue'), meta: { title: 'Tasks' } },
       { path: 'settings', name: 'Settings', component: () => import('../views/Settings.vue'), meta: { title: 'Settings' } }
     ]

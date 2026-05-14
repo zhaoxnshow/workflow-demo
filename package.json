@@ -1,5 +1,5 @@
 {
-  "name": "work-flow-demo",
+  "name": "workflow-demo",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -9,12 +9,16 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "vue": "^3.5.0",
-    "vue-router": "^4.4.0",
-    "pinia": "^2.2.0",
-    "element-plus": "^2.8.0",
+    "@bpmn-io/properties-panel": "^3.42.0",
     "@element-plus/icons-vue": "^2.3.1",
-    "vue-i18n": "^9.14.0"
+    "bpmn-js": "^18.16.1",
+    "bpmn-js-properties-panel": "^5.54.0",
+    "camunda-bpmn-moddle": "^7.0.1",
+    "element-plus": "^2.8.0",
+    "pinia": "^2.2.0",
+    "vue": "^3.5.0",
+    "vue-i18n": "^9.14.0",
+    "vue-router": "^4.4.0"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^5.1.0",
